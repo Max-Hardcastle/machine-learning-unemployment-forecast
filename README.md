@@ -10,6 +10,13 @@ The project trained models on data from a stable economic period, and tested the
 
 Findings show that none of the models could accurately forecast unemployment during volatile periods when volatility was absent from the training data.
 
+\## Example output
+
+The figure below shows actual versus predicted UK unemployment rates during the two volatile test periods.
+
+![Actual vs predicted unemployment rates](actual_vs_predicted.png)
+
+
 \## Setup Instructions
 
 This project requires:
