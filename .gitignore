@@ -1,0 +1,17 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+#Python cache files
+__pycache__/
+*.pyc
+
+# Outputs
+outputs/*
+!outputs/.gitkeep
+
+# Processed data
+data/processed/*
+!data/processed/.gitkeep
+
+# Virtual environment (future)
+venv/
